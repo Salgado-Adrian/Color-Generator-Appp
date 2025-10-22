@@ -7,16 +7,21 @@ body{
 .container{
   width: 600px;
   height: 600px;
-  background: dodgerblue;
+  background: #283618;
   margin: 10px auto;
 }
 .color-box{
   width: 600px;
   height: 100px;
-  background: #ff0000;
+  background: #fefae0;
   display: flex;
   flex-display: column;
 
+}
+#colorPicker{
+  width: 62px;
+  height: 42px;
+  border: #888888 2px solid;
 }
 #drop-color{
   margin: 25px 10px;
@@ -75,6 +80,6 @@ body{
 .footer-text{
   display: flex;
   text-align: center;
-  gap: 85px;
-  margin-left: 40px;
+  gap: 50px;
+  margin-left: 20px;
 }
