@@ -1,9 +1,80 @@
 body{
-  font-family: Impact;
+  font-family: "Rubik", sans-serif;
+  color: #ffffff;
+  background: #888888;
+
 }
 .container{
-
+  width: 600px;
+  height: 600px;
+  background: dodgerblue;
+  margin: 10px auto;
 }
 .color-box{
+  width: 600px;
+  height: 100px;
+  background: #ff0000;
+  display: flex;
+  flex-display: column;
 
+}
+#drop-color{
+  margin: 25px 10px;
+  width: 312px;
+  height: 42px;
+  border: #888888 2px solid;
+
+}
+#sample-color{
+  margin-left: 50px;
+  margin-right: 25px;
+  margin-top: 25px;
+  background: white;
+  width: 62px;
+  height: 42px;
+  border: #888888 2px solid;
+
+}
+#btn-generate{
+  margin: 25px 10px;
+  width: 100px;
+  height: 42px;
+  border-radius: 5px;
+  border: #888888 2px solid;
+}
+.colors-containter{
+  display: flex;
+  flex-wrap: nowrap;
+  background: white;
+  width: 600px;
+  height: 400px;
+
+}
+.box{
+  width: 120px;
+  height: 400px;
+}
+#box1{
+  background: yellow;
+}
+#box2{
+  background: green;
+}
+#box3{
+  background: blue;
+}
+#box4{
+  background: orange;
+}
+#box5{
+  background: purple;
+}
+#box6{
+  background: pink;
+}
+.footer-text{
+  display: flex;
+  text-align: center;
+  gap: 85px;
+  margin-left: 40px;
 }
